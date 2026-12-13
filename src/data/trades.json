@@ -1,0 +1,298 @@
+{
+  "defaultTradeId": "house_cleaning",
+  "trades": [
+    {
+      "id": "house_cleaning",
+      "name": "House Cleaning",
+      "suggestedHourly": 36,
+      "minCalloutHours": 2,
+      "defaultMinCalloutEnabled": false,
+      "benchmark": {
+        "low": 30,
+        "typical": 38,
+        "high": 48,
+        "unit": "per hr",
+        "note": "Editable starting estimate"
+      },
+      "secondaryBenchmark": {
+        "label": "3-bed home clean",
+        "low": 160,
+        "typical": 215,
+        "high": 270,
+        "unit": "per job"
+      },
+      "starterTemplates": [
+        {
+          "id": "hc_standard_3bed",
+          "title": "Standard 3-Bed Home Clean",
+          "defaultHours": 4.5,
+          "minCalloutHours": 2,
+          "note": "Kitchen, 2 baths, living areas, vacuum & mop"
+        },
+        {
+          "id": "hc_deep_clean",
+          "title": "Deep Clean / Move-Out",
+          "defaultHours": 6.5,
+          "minCalloutHours": 2,
+          "note": "Baseboards, inside appliances, window sills, heavy scrub"
+        },
+        {
+          "id": "hc_biweekly",
+          "title": "Bi-Weekly Maintenance Visit",
+          "defaultHours": 3,
+          "minCalloutHours": 2,
+          "note": "Recurring upkeep for regular clients"
+        }
+      ],
+      "defaultSupplies": [
+        { "id": "hc_sup_1", "name": "Eco all-purpose & bath spray", "cost": 12 },
+        { "id": "hc_sup_2", "name": "Microfibre cloths & mop pads", "cost": 9 },
+        { "id": "hc_sup_3", "name": "Garbage bags & scrub sponges", "cost": 7 }
+      ],
+      "scopeChips": [
+        { "id": "hc_chip_1", "label": "Inside oven / fridge", "addHours": 1.0, "addSupplies": 4 },
+        { "id": "hc_chip_2", "label": "Pet hair / heavy soil", "addHours": 0.5, "addSupplies": 3 },
+        { "id": "hc_chip_3", "label": "Interior window tracks", "addHours": 1.0, "addSupplies": 2 }
+      ],
+      "t2125Prompts": [
+        "Cleaning sprays, disinfectants, sponges, and vacuum bags (Supplies)",
+        "Business-use km to and between client homes (Motor vehicle expenses)",
+        "Vacuum, steam mop, gloves, and caddy gear (Small tools & safety gear)",
+        "Flyers, local listings, and client booking tools (Advertising & admin)"
+      ]
+    },
+    {
+      "id": "lawn_snow",
+      "name": "Lawn & Snow Care",
+      "suggestedHourly": 45,
+      "minCalloutHours": 1.5,
+      "defaultMinCalloutEnabled": false,
+      "benchmark": {
+        "low": 40,
+        "typical": 65,
+        "high": 90,
+        "unit": "per visit",
+        "note": "Editable starting estimate"
+      },
+      "starterTemplates": [
+        {
+          "id": "ls_mow_trim",
+          "title": "Weekly Mow, Trim & Blow",
+          "defaultHours": 1.5,
+          "minCalloutHours": 1,
+          "note": "Front/back cut, string trim edges, blow walkways"
+        },
+        {
+          "id": "ls_snow_clear",
+          "title": "Driveway & Walk Snow Clearing",
+          "defaultHours": 1.5,
+          "minCalloutHours": 1.5,
+          "note": "Double driveway, front steps, walkway + ice melt"
+        },
+        {
+          "id": "ls_seasonal_cleanup",
+          "title": "Spring / Fall Yard Cleanup",
+          "defaultHours": 4,
+          "minCalloutHours": 2,
+          "note": "Leaf clearing, bed edging, bagging & haul-off"
+        }
+      ],
+      "defaultSupplies": [
+        { "id": "ls_sup_1", "name": "Mower / blower fuel & trimmer line", "cost": 14 },
+        { "id": "ls_sup_2", "name": "Ice melt / treated salt bag", "cost": 16 },
+        { "id": "ls_sup_3", "name": "Yard waste paper bags", "cost": 8 }
+      ],
+      "scopeChips": [
+        { "id": "ls_chip_1", "label": "Overgrown grass (+1st cut)", "addHours": 0.5, "addSupplies": 4 },
+        { "id": "ls_chip_2", "label": "Green waste haul-away", "addHours": 0.5, "addSupplies": 12 },
+        { "id": "ls_chip_3", "label": "Extra ice-melt treatment", "addHours": 0.5, "addSupplies": 10 }
+      ],
+      "t2125Prompts": [
+        "Fuel, trimmer line, lawn bags, and ice melt salt (Supplies)",
+        "Truck/trailer mileage between properties (Motor vehicle expenses)",
+        "Mower blades, shovels, steel-toe boots, ear protection (Small tools & safety gear)",
+        "Door hangers, yard signs, and local promos (Advertising & admin)"
+      ]
+    },
+    {
+      "id": "handyperson",
+      "name": "Handyperson",
+      "suggestedHourly": 62,
+      "minCalloutHours": 2,
+      "defaultMinCalloutEnabled": true,
+      "benchmark": {
+        "low": 55,
+        "typical": 70,
+        "high": 85,
+        "unit": "per hr",
+        "note": "Editable starting estimate"
+      },
+      "starterTemplates": [
+        {
+          "id": "hp_punch_list",
+          "title": "Half-Day Home Repair Punch List",
+          "defaultHours": 3.5,
+          "minCalloutHours": 2,
+          "note": "Doors, trim, caulking, hardware swaps, minor drywall"
+        },
+        {
+          "id": "hp_callout",
+          "title": "2-Hour Minimum Service Call",
+          "defaultHours": 2,
+          "minCalloutHours": 2,
+          "note": "TV mount, faucet swap, shelf install, quick diagnostics"
+        },
+        {
+          "id": "hp_deck_fence",
+          "title": "Deck / Fence Board & Gate Repair",
+          "defaultHours": 5,
+          "minCalloutHours": 2,
+          "note": "Replace rotted boards, re-hang gate latch, exterior screws"
+        }
+      ],
+      "defaultSupplies": [
+        { "id": "hp_sup_1", "name": "Screws, anchors & fasteners", "cost": 18 },
+        { "id": "hp_sup_2", "name": "Caulking, wood filler & sandpaper", "cost": 15 },
+        { "id": "hp_sup_3", "name": "Job-specific lumber / hardware", "cost": 45 }
+      ],
+      "scopeChips": [
+        { "id": "hp_chip_1", "label": "Hardware store supply run", "addHours": 0.5, "addSupplies": 0 },
+        { "id": "hp_chip_2", "label": "Drywall patch & prime", "addHours": 1.0, "addSupplies": 18 },
+        { "id": "hp_chip_3", "label": "Heavy debris disposal", "addHours": 0.5, "addSupplies": 15 }
+      ],
+      "t2125Prompts": [
+        "Fasteners, caulk, lumber, and consumables billed to jobs (Supplies)",
+        "Mileage to job sites and hardware runs (Motor vehicle expenses)",
+        "Saw blades, drill bits, work boots, safety glasses (Small tools & safety gear)",
+        "Business cards, liability insurance admin, and listing fees (Advertising & admin)"
+      ]
+    },
+    {
+      "id": "mobile_auto",
+      "name": "Mobile Auto Care",
+      "suggestedHourly": 58,
+      "minCalloutHours": 1.5,
+      "defaultMinCalloutEnabled": true,
+      "benchmark": {
+        "low": 50,
+        "typical": 65,
+        "high": 85,
+        "unit": "per hr",
+        "note": "Editable starting estimate (placeholder)"
+      },
+      "starterTemplates": [
+        {
+          "id": "ma_full_detail",
+          "title": "Interior + Exterior Full Detail",
+          "defaultHours": 3.5,
+          "minCalloutHours": 1.5,
+          "note": "Deep vacuum, steam/shampoo seats, wash, clay & sealant"
+        },
+        {
+          "id": "ma_tire_swap",
+          "title": "On-Rim Seasonal Tire Swap",
+          "defaultHours": 1.5,
+          "minCalloutHours": 1.5,
+          "note": "Jack, torque to spec, set PSI, bag off-season tires"
+        }
+      ],
+      "defaultSupplies": [
+        { "id": "ma_sup_1", "name": "Soap, APC, wheel cleaner & wax", "cost": 22 },
+        { "id": "ma_sup_2", "name": "Shop towels, brushes & applicators", "cost": 12 },
+        { "id": "ma_sup_3", "name": "Tire bags & brake/anti-seize lube", "cost": 9 }
+      ],
+      "scopeChips": [
+        { "id": "ma_chip_1", "label": "SUV / 3-row vehicle size", "addHours": 1.0, "addSupplies": 8 },
+        { "id": "ma_chip_2", "label": "Heavy salt / pet hair removal", "addHours": 1.0, "addSupplies": 6 },
+        { "id": "ma_chip_3", "label": "Headlight restoration", "addHours": 0.5, "addSupplies": 12 }
+      ],
+      "t2125Prompts": [
+        "Detailing chemicals, towels, and tire consumables (Supplies)",
+        "Driveway-to-driveway service van mileage (Motor vehicle expenses)",
+        "Torque wrench, jack stands, polisher pads, knee pads (Small tools & safety gear)",
+        "Local community ads and booking page fees (Advertising & admin)"
+      ]
+    },
+    {
+      "id": "pet_care",
+      "name": "Pet Care & Errands",
+      "suggestedHourly": 32,
+      "minCalloutHours": 1,
+      "defaultMinCalloutEnabled": false,
+      "benchmark": {
+        "low": 26,
+        "typical": 34,
+        "high": 45,
+        "unit": "per hr",
+        "note": "Editable starting estimate (placeholder)"
+      },
+      "starterTemplates": [
+        {
+          "id": "pc_walk_dropin",
+          "title": "Dog Walk + Feeding Drop-In",
+          "defaultHours": 1,
+          "minCalloutHours": 1,
+          "note": "45-min walk, fresh water, meal prep & photo update"
+        },
+        {
+          "id": "pc_errand_run",
+          "title": "Senior Errands & Grocery Run",
+          "defaultHours": 2,
+          "minCalloutHours": 1,
+          "note": "Pickup, delivery, unpacking & pharmacy stop"
+        }
+      ],
+      "defaultSupplies": [
+        { "id": "pc_sup_1", "name": "Waste bags, wipes & treats", "cost": 6 },
+        { "id": "pc_sup_2", "name": "Insulated tote / sanitizer", "cost": 5 }
+      ],
+      "scopeChips": [
+        { "id": "pc_chip_1", "label": "Second dog / extra pet", "addHours": 0.5, "addSupplies": 3 },
+        { "id": "pc_chip_2", "label": "Holiday / weekend rate", "addHours": 0.5, "addSupplies": 0 },
+        { "id": "pc_chip_3", "label": "Extra store stop", "addHours": 0.5, "addSupplies": 0 }
+      ],
+      "t2125Prompts": [
+        "Leashes, waste bags, wipes, and pet treats (Supplies)",
+        "Client visit and errand driving mileage (Motor vehicle expenses)",
+        "All-weather footwear, headlamp, insulated bags (Small tools & safety gear)",
+        "Flyers, vet board cards, and scheduling app fees (Advertising & admin)"
+      ]
+    },
+    {
+      "id": "custom_trade",
+      "name": "Custom Trade",
+      "suggestedHourly": 45,
+      "minCalloutHours": 2,
+      "defaultMinCalloutEnabled": false,
+      "benchmark": {
+        "low": 35,
+        "typical": 50,
+        "high": 70,
+        "unit": "per hr",
+        "note": "Editable starting estimate (placeholder)"
+      },
+      "starterTemplates": [
+        {
+          "id": "ct_starter",
+          "title": "Standard Local Service Job",
+          "defaultHours": 2.5,
+          "minCalloutHours": 2,
+          "note": "Customize title, hours, and materials for your trade"
+        }
+      ],
+      "defaultSupplies": [
+        { "id": "ct_sup_1", "name": "Job materials & consumables", "cost": 20 }
+      ],
+      "scopeChips": [
+        { "id": "ct_chip_1", "label": "Rush / same-day turnaround", "addHours": 0.5, "addSupplies": 0 },
+        { "id": "ct_chip_2", "label": "Extra materials allowance", "addHours": 0, "addSupplies": 25 }
+      ],
+      "t2125Prompts": [
+        "Direct job materials and consumables (Supplies)",
+        "Business-use vehicle travel km (Motor vehicle expenses)",
+        "Hand tools, protective gear, and small equipment (Small tools & safety gear)",
+        "Local ads, web presence, and office software (Advertising & admin)"
+      ]
+    }
+  ]
+}

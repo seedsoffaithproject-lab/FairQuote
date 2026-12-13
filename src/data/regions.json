@@ -1,0 +1,47 @@
+{
+  "hstRate": 0.13,
+  "estimateLabel": "Editable starting estimate",
+  "defaultRegionId": "rural_small_town",
+  "regions": [
+    {
+      "id": "rural_small_town",
+      "label": "Rural & Small Town (Brant / Oxford / Drumbo)",
+      "shortLabel": "Rural & Small Town",
+      "multiplier": 1.0,
+      "defaultRoundTripKm": 28,
+      "estimateLabel": "Editable starting estimate",
+      "starterRoutes": [
+        { "id": "r_paris", "label": "Drumbo to Paris (20 km)", "km": 20 },
+        { "id": "r_woodstock", "label": "Drumbo to Woodstock (26 km)", "km": 26 },
+        { "id": "r_cambridge", "label": "Drumbo to Cambridge (34 km)", "km": 34 },
+        { "id": "r_kitchener", "label": "Drumbo to Kitchener (42 km)", "km": 42 }
+      ]
+    },
+    {
+      "id": "mid_size_city",
+      "label": "Mid-Size City (KW / Cambridge / Guelph / London)",
+      "shortLabel": "Mid-Size City",
+      "multiplier": 1.1,
+      "defaultRoundTripKm": 18,
+      "estimateLabel": "Editable starting estimate",
+      "starterRoutes": [
+        { "id": "m_crosstown", "label": "Cross-town client visit (14 km)", "km": 14 },
+        { "id": "m_suburb", "label": "Suburb round trip (22 km)", "km": 22 },
+        { "id": "m_supply", "label": "Supply store + job loop (28 km)", "km": 28 }
+      ]
+    },
+    {
+      "id": "gta_ottawa",
+      "label": "GTA & Ottawa Metro",
+      "shortLabel": "GTA & Ottawa Metro",
+      "multiplier": 1.25,
+      "defaultRoundTripKm": 14,
+      "estimateLabel": "Editable starting estimate",
+      "starterRoutes": [
+        { "id": "g_loop", "label": "Neighbourhood loop (10 km)", "km": 10 },
+        { "id": "g_district", "label": "Across-district round trip (18 km)", "km": 18 },
+        { "id": "g_downtown", "label": "Downtown + parking trip (14 km)", "km": 14 }
+      ]
+    }
+  ]
+}
